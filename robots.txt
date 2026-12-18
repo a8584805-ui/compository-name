@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a8584805-ui.github.io/compository-name/sitemap.xml
