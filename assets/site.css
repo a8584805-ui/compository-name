@@ -22,6 +22,9 @@ main{max-width:1080px;margin:0 auto;padding:24px 20px 64px}
 .flag{display:inline-flex;align-items:center;gap:6px;font-size:12px;background:#fff;border:1px solid #ddd2b8;padding:3px 8px;border-radius:20px}
 .flag svg{width:26px;height:17px;border:1px solid #ccc}
 .portrait{max-width:360px;width:100%;border:2px solid var(--gold);border-radius:4px}
+.filterbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0;font-size:14px}
+.filterbar a{padding:5px 14px;border:1px solid var(--gold);border-radius:20px;background:#fff;text-decoration:none;color:var(--ink)}
+.filterbar a.on{background:var(--ink);color:#f6f1e5}
 .pager{display:flex;gap:10px;justify-content:center;margin:28px 0;flex-wrap:wrap}
 .pager a,.pager span{padding:6px 14px;border:1px solid var(--gold);border-radius:20px;text-decoration:none;background:#fff}
 input[type=search]{width:100%;max-width:560px;padding:12px 16px;font-size:16px;border:1px solid var(--gold);border-radius:24px}
