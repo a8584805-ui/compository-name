@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registry of Composers | 中世纪至当代</title><meta name="description" content="严肃／广义古典音乐史，从中世纪至当代所有已知有记录的非匿名作曲家，逐人建立完整详条：官方姓名、生卒年月日、学习经历、创作经历、擅长体裁、代表作品、核心成就、本人真实图像与逐栏来源。">
+<link rel="alternate" hreflang="en" href="https://a8584805-ui.github.io/compository-name/">
+<link rel="alternate" hreflang="zh-Hans" href="https://a8584805-ui.github.io/compository-name/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://a8584805-ui.github.io/compository-name/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://a8584805-ui.github.io/compository-name/">
+<link rel="stylesheet" href="/assets/site.css"></head><body>
+<header class="site"><a class="brand" href="/zh-hans/">Registry of Composers</a>
+<nav><a href="/zh-hans/composers/">作曲家详条名录</a>
+<a href="/zh-hans/performed/">演奏与录音名录</a>
+<a href="/zh-hans/">简体中文</a><a href="/zh-hant/">繁體中文</a><a href="/">English</a></nav></header>
+<main><section class="hero"><div class="latin">Index Compositorum</div>
+<h1>Registry of Composers</h1><p>严肃／广义古典音乐史，从中世纪至当代所有已知有记录的非匿名作曲家，逐人建立完整详条：官方姓名、生卒年月日、学习经历、创作经历、擅长体裁、代表作品、核心成就、本人真实图像与逐栏来源。</p>
+<input type="search" id="q" placeholder="搜索姓名、异名或代表作品名（原文／中文译名）…" autocomplete="off"><div id="results"></div></section>
+<div class="cover"><figure><a href="/zh-hans/composer/johann-sebastian-bach/"><img loading="lazy" data-img="johann-sebastian-bach" alt="Johann Sebastian Bach"></a><figcaption>Johann Sebastian Bach</figcaption></figure><figure><a href="/zh-hans/composer/wolfgang-amadeus-mozart/"><img loading="lazy" data-img="wolfgang-amadeus-mozart" alt="Wolfgang Amadeus Mozart"></a><figcaption>Wolfgang Amadeus Mozart</figcaption></figure><figure><a href="/zh-hans/composer/ludwig-van-beethoven/"><img loading="lazy" data-img="ludwig-van-beethoven" alt="Ludwig van Beethoven"></a><figcaption>Ludwig van Beethoven</figcaption></figure><figure><a href="/zh-hans/composer/wilhelm-richard-wagner/"><img loading="lazy" data-img="wilhelm-richard-wagner" alt="Wilhelm Richard Wagner"></a><figcaption>Wilhelm Richard Wagner</figcaption></figure><figure><a href="/zh-hans/composer/franz-joseph-haydn/"><img loading="lazy" data-img="franz-joseph-haydn" alt="Franz Joseph Haydn"></a><figcaption>Franz Joseph Haydn</figcaption></figure><figure><a href="/zh-hans/composer/igor-fyodorovich-stravinsky/"><img loading="lazy" data-img="igor-fyodorovich-stravinsky" alt="Igor Fyodorovich Stravinsky"></a><figcaption>Igor Fyodorovich Stravinsky</figcaption></figure><figure><a href="/zh-hans/composer/claudio-monteverdi/"><img loading="lazy" data-img="claudio-monteverdi" alt="Claudio Monteverdi"></a><figcaption>Claudio Monteverdi</figcaption></figure><figure><a href="/zh-hans/composer/franz-peter-schubert/"><img loading="lazy" data-img="franz-peter-schubert" alt="Franz Peter Schubert"></a><figcaption>Franz Peter Schubert</figcaption></figure><figure><a href="/zh-hans/composer/claude-debussy/"><img loading="lazy" data-img="claude-debussy" alt="Claude Debussy"></a><figcaption>Claude Debussy</figcaption></figure><figure><a href="/zh-hans/composer/johannes-brahms/"><img loading="lazy" data-img="johannes-brahms" alt="Johannes Brahms"></a><figcaption>Johannes Brahms</figcaption></figure></div>
+<div class="stats"><div><b>65</b>已上线完整详条（首批）</div>
+<div><b>12,000–18,000</b>全索引预估规模（待分批补齐）</div><div><b>47</b>附合法授权真实图像，其余明写原因</div></div>
+<p style="text-align:center"><a href="/zh-hans/composers/">作曲家详条名录 →</a> ·
+<a href="/zh-hans/performed/">演奏与录音名录 →</a></p>
+<script>
+let IDX=null;const q=document.getElementById('q'),R=document.getElementById('results');
+q.addEventListener('input',async()=>{const v=q.value.trim().toLowerCase();if(!v){R.innerHTML='';return}
+if(!IDX)IDX=await(await fetch('/assets/search-index.json')).json();
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+R.innerHTML=IDX.filter(x=>norm(x.k).includes(norm(v))).slice(0,10)
+.map(x=>'<a href="/zh-hans/composer/'+x.s+'/">'+x.n+' <span class="mut">'+x.d+'</span></a>').join('');});
+</script></main>
+<footer>Registry of Composers · <i>Index Compositorum</i></footer>
+<script src="/assets/img-loader.js" defer></script></body></html>
