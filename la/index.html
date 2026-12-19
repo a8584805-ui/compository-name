@@ -14,8 +14,13 @@
 <link rel="alternate" hreflang="x-default" href="https://a8584805-ui.github.io/compository-name/">
 <link rel="stylesheet" href="/compository-name/assets/site.css"></head><body>
 <header class="site"><a class="brand" href="/compository-name/la/">Registry of Composers</a>
-<nav><a href="/compository-name/la/composers/">Descriptiones compositorum</a>
+<button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mainnav">Index</button>
+<nav id="mainnav"><a href="/compository-name/la/">Pagina prima</a>
+<a href="/compository-name/la/composers/">Compositores</a>
 <a href="/compository-name/la/performed/">Acti &amp; incisi</a>
+<a href="/compository-name/la/famous/">Quingenti clari</a>
+<a href="/compository-name/la/explore/">Explora</a>
+<a href="/compository-name/la/about/">De opere et fontibus</a>
 <label class="langsel">Lingua<select id="langsel" data-lang="la" aria-label="Lingua"></select></label><noscript><a href="/compository-name/">English</a> <a href="/compository-name/zh-hans/">简体中文</a> <a href="/compository-name/zh-hant/">繁體中文</a> <a href="/compository-name/de/">Deutsch</a> <a href="/compository-name/fr/">Français</a> <a href="/compository-name/it/">Italiano</a> <a href="/compository-name/ru/">Русский</a> <a href="/compository-name/la/">Latina</a></noscript></nav></header>
 <main><section class="hero"><div class="latin">Index Compositorum</div>
 <h1>Registry of Composers</h1><p>Omnes compositores noti et non anonymi historiae musicae severae, a Medio Aevo ad aetatem nostram — singuli cum descriptione plena: nomen officiale, dies vitae exacti, studia, cursus, genera, opera praecipua, merita principalia, imago authentica et fontes per singula capita.</p>
@@ -35,6 +40,7 @@ R.innerHTML=IDX.filter(x=>norm(x.k).includes(norm(v))).slice(0,10)
 .map(x=>'<a href="/compository-name/la/composer/'+x.s+'/">'+x.n+' <span class="mut">'+x.d+'</span></a>').join('');});
 </script></main>
 <footer>Registry of Composers · <i>Index Compositorum</i></footer>
+<script src="/compository-name/assets/nav.js" defer></script>
 <script src="/compository-name/assets/langs.js" defer></script>
 <script src="/compository-name/assets/img-loader.js" defer></script>
 <script src="/compository-name/assets/analytics.js" defer></script></body></html>
