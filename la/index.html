@@ -21,16 +21,21 @@
 <a href="/compository-name/la/famous/">Quingenti clari</a>
 <a href="/compository-name/la/explore/">Explora</a>
 <a href="/compository-name/la/about/">De opere et fontibus</a>
+<a href="#" data-random data-prefix="/la">Compositor fortuitus</a>
 <label class="langsel">Lingua<select id="langsel" data-lang="la" aria-label="Lingua"></select></label><noscript><a href="/compository-name/">English</a> <a href="/compository-name/zh-hans/">简体中文</a> <a href="/compository-name/zh-hant/">繁體中文</a> <a href="/compository-name/de/">Deutsch</a> <a href="/compository-name/fr/">Français</a> <a href="/compository-name/it/">Italiano</a> <a href="/compository-name/ru/">Русский</a> <a href="/compository-name/la/">Latina</a></noscript></nav></header>
 <main><section class="hero"><div class="latin">Index Compositorum</div>
 <h1>Registry of Composers</h1><p>Omnes compositores noti et non anonymi historiae musicae severae, a Medio Aevo ad aetatem nostram — singuli cum descriptione plena: nomen officiale, dies vitae exacti, studia, cursus, genera, opera praecipua, merita principalia, imago authentica et fontes per singula capita.</p>
 <input type="search" id="q" placeholder="Quaere nomen officiale aut nomen alterum…" autocomplete="off"><div id="results"></div></section>
 <div class="cover"><figure><a href="/compository-name/la/composer/johann-sebastian-bach/"><img loading="lazy" data-img="johann-sebastian-bach" alt="Johann Sebastian Bach"></a><figcaption>Johann Sebastian Bach</figcaption></figure><figure><a href="/compository-name/la/composer/wolfgang-amadeus-mozart/"><img loading="lazy" data-img="wolfgang-amadeus-mozart" alt="Wolfgang Amadeus Mozart"></a><figcaption>Wolfgang Amadeus Mozart</figcaption></figure><figure><a href="/compository-name/la/composer/ludwig-van-beethoven/"><img loading="lazy" data-img="ludwig-van-beethoven" alt="Ludwig van Beethoven"></a><figcaption>Ludwig van Beethoven</figcaption></figure><figure><a href="/compository-name/la/composer/wilhelm-richard-wagner/"><img loading="lazy" data-img="wilhelm-richard-wagner" alt="Wilhelm Richard Wagner"></a><figcaption>Wilhelm Richard Wagner</figcaption></figure><figure><a href="/compository-name/la/composer/franz-joseph-haydn/"><img loading="lazy" data-img="franz-joseph-haydn" alt="Franz Joseph Haydn"></a><figcaption>Franz Joseph Haydn</figcaption></figure><figure><a href="/compository-name/la/composer/igor-fyodorovich-stravinsky/"><img loading="lazy" data-img="igor-fyodorovich-stravinsky" alt="Igor Fyodorovich Stravinsky"></a><figcaption>Igor Fyodorovich Stravinsky</figcaption></figure><figure><a href="/compository-name/la/composer/claudio-monteverdi/"><img loading="lazy" data-img="claudio-monteverdi" alt="Claudio Monteverdi"></a><figcaption>Claudio Monteverdi</figcaption></figure><figure><a href="/compository-name/la/composer/franz-peter-schubert/"><img loading="lazy" data-img="franz-peter-schubert" alt="Franz Peter Schubert"></a><figcaption>Franz Peter Schubert</figcaption></figure><figure><a href="/compository-name/la/composer/claude-debussy/"><img loading="lazy" data-img="claude-debussy" alt="Claude Debussy"></a><figcaption>Claude Debussy</figcaption></figure><figure><a href="/compository-name/la/composer/johannes-brahms/"><img loading="lazy" data-img="johannes-brahms" alt="Johannes Brahms"></a><figcaption>Johannes Brahms</figcaption></figure></div>
-<div class="stats"><div><b>193</b>descriptiones plenae editae (primae partes)</div>
-<div><b>12,000–18,000</b>index totus aestimatus (per partes complendus)</div><div><b>85</b>descriptiones cum imaginibus authenticis legitime concessis; ceteris causa indicatur</div></div>
+<div class="stats"><div><b>337</b>descriptiones plenae editae (primae partes)</div>
+<div><b>12,000–18,000</b>index totus aestimatus (per partes complendus)</div><div><b>218</b>descriptiones cum imaginibus authenticis legitime concessis; ceteris causa indicatur</div></div>
+<section class="today" id="today-composer" data-prefix="/la" data-lang="la"
+ data-born="Hoc die natus"
+ data-died="Hoc die mortuus">
+<h2>Compositor diei</h2><div class="today-body"></div></section>
 <p style="text-align:center"><a href="/compository-name/la/composers/">Descriptiones compositorum →</a> ·
 <a href="/compository-name/la/performed/">Acti &amp; incisi →</a></p>
-<p style="text-align:center" class="mut">16 ex 193 commentariis Latine versis</p>
+<p style="text-align:center" class="mut">16 ex 337 commentariis Latine versis</p>
 <script>
 let IDX=null;const q=document.getElementById('q'),R=document.getElementById('results');
 q.addEventListener('input',async()=>{const v=q.value.trim().toLowerCase();if(!v){R.innerHTML='';return}
@@ -41,6 +46,7 @@ R.innerHTML=IDX.filter(x=>norm(x.k).includes(norm(v))).slice(0,10)
 </script></main>
 <footer>Registry of Composers · <i>Index Compositorum</i></footer>
 <script src="/compository-name/assets/nav.js" defer></script>
+<script src="/compository-name/assets/features.js" defer></script>
 <script src="/compository-name/assets/langs.js" defer></script>
 <script src="/compository-name/assets/img-loader.js" defer></script>
 <script src="/compository-name/assets/analytics.js" defer></script></body></html>
